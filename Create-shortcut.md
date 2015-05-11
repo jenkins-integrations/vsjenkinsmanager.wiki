@@ -1,3 +1,3 @@
-You could create a shortcut to the "Build on Jenkins" command by opening Tools -> Options -> Environment -> Keyboard. Search for "Jenkins" and you will find a view and a contextmenu command, you'll want the contextmenu (the other one just opens the manager itself).
+You could create a keyboard shortcut to the "Build on Jenkins" command by opening Tools -> Options -> Environment -> Keyboard. Search for "Jenkins" and you will find a view and a contextmenu command, you'll want the contextmenu (the other one just opens the manager itself).
 
 ![Create a shortcut](https://github.com/tomkuijsten/vsjenkinsmanager/blob/master/Resources/Wiki/VS-JenkinsPlugin-KeyboardShortcut.png)
