@@ -1,4 +1,4 @@
-Tip upfront: Don't forget to save your changes using the "Apply" button!
+**Tip upfront:** Don't forget to save your changes using the "Apply" button!
 
 When you just installed the extension, you'll want to add a Jenkins server. Open the Jenkins Manager (View->Other Windows->Jenkins Manager) and click the "Settings" button. This will take you to the settings menu.
 
