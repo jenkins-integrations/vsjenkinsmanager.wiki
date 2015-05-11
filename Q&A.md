@@ -1,0 +1,2 @@
+Q: After "Build on Jenkins" it seems like nothing happens?
+A: Not every Jenkins server will immediately start building a job (e.g. no build executer available). You will however see a clock icon at the right of the jobs name with a tooltip.
