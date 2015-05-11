@@ -6,10 +6,6 @@ Requirements:
 * Jenkins server (min v1.367)
 * Visual Studio 2013 ([other versions planned](https://github.com/tomkuijsten/vsjenkinsmanager/issues/35))
 
-Screenshot:
-
-<img src="https://github.com/tomkuijsten/vsjenkinsmanager/blob/master/Resources/Wiki/VS-JenkinsPlugin-LinkToCurrentSolution.png" style="float: right">
-
 Quick howto:
 * [Install the extension](https://visualstudiogallery.msdn.microsoft.com/3471d451-c1f1-4273-b305-acf81e4f8b32)
 * [Add a server](https://github.com/tomkuijsten/vsjenkinsmanager/wiki/Add-a-server)
