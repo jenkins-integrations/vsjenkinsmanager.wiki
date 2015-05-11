@@ -9,4 +9,5 @@ Requirements:
 Quick howto:
 * [Install the extension](https://visualstudiogallery.msdn.microsoft.com/3471d451-c1f1-4273-b305-acf81e4f8b32)
 * [Add a server](https://github.com/tomkuijsten/vsjenkinsmanager/wiki/Add-a-server)
+* [Link a job](https://github.com/tomkuijsten/vsjenkinsmanager/wiki/Link-a-job)
 * [Create a shortcut](https://github.com/tomkuijsten/vsjenkinsmanager/wiki/Create-shortcut)
