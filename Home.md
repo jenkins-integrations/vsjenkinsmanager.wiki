@@ -4,7 +4,7 @@ Our company uses Jenkins as a CI server to build/test/deploy all our .NET code, 
 
 ### Requirements
 * Jenkins server (min v1.367)
-* Visual Studio 2013 ([other versions planned](https://github.com/tomkuijsten/vsjenkinsmanager/issues/35))
+* Visual Studio 2012, 2013 or 2015
 
 ### Quick howto
 * [Install the extension](https://visualstudiogallery.msdn.microsoft.com/3471d451-c1f1-4273-b305-acf81e4f8b32)
